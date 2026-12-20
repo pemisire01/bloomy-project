@@ -1,16 +1,37 @@
-# React + Vite
+# 🌤️ Weather Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive weather dashboard built with React, JavaScript, HTML and CSS.
 
-Currently, two official plugins are available:
+## About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This project provides an interactive interface for checking weather information. It demonstrates my practical experience with React development and API integration.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Search for weather information.
+- Display current weather conditions.
+- Responsive user interface.
+- API integration using Fetch.
+- Interactive weather information display.
 
-## Expanding the Oxlint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Weather API
+
+## Live Demo
+
+https://bloomy-project-weather.vercel.app/
+
+## What I Learned
+
+- Building reusable React components.
+- Managing state with React hooks.
+- Fetching and displaying API data.
+- Creating responsive layouts.
+- Deploying web applications.
+
+## Developer
